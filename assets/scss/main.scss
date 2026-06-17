@@ -1,0 +1,61 @@
+@import 'variables';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #FFFFFF;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  font-size: 16px;
+  text-decoration: none;
+  
+  &--primary {
+    background-color: #FF9500;
+    color: #FFFFFF;
+    
+    &:hover {
+      background-color: #e68600;
+    }
+  }
+  
+  &--dark {
+    background-color: #1A1A1A;
+    color: #FFFFFF;
+    
+    &:hover {
+      background-color: #333333;
+    }
+  }
+  
+  &--outline {
+    background-color: transparent;
+    border: 2px solid #FF9500;
+    color: #FF9500;
+    
+    &:hover {
+      background-color: #FF9500;
+      color: #FFFFFF;
+    }
+  }
+}
